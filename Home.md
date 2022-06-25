@@ -25,16 +25,25 @@ The Wavefront filter works without any additional configuration.
 These codes can be used to insert 3D models elsewhere in Moodle. 
 
 ## Obtaining a code
-Before you begin, ensure the Wavefront filter is installed and enabled. You will need to install the Wavefront renderer activity plugin, create a gallery, and upload one or more models to that gallery. For full instructions see [https://github.com/iandavidwild/moodle-mod_wavefront/wiki#wavefront-activity-settings](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#wavefront-activity-settings). 
+Before you begin, ensure the Wavefront filter is installed and enabled. You will need to install the Wavefront renderer activity plugin, create a gallery, and upload one or more models to that gallery. For full instructions on configuring a gallery and uploading models see [https://github.com/iandavidwild/moodle-mod_wavefront/wiki#wavefront-activity-settings](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#wavefront-activity-settings). 
 
-editing is turned on, and that your role has the _mod/wavefront:embed_ capability:
+To obtain a code, ensure gallery editing is turned on and that your role has the _mod/wavefront:embed_ capability:
 
 ![Screen grab showing a wavefront model shortcode](https://ianwild.co.uk/wp-content/uploads/2022/06/shortcode.jpg)
 
+_**Note:** shortcodes will not be displayed unless the Wavefront filter is installed and enabled._ 
 
-
-For example, here is a page containing an intruction to the human skeleton:
+## Using a code
+Simply insert a code wherever you wish to display a model. For example, the above model of a human skeleton is being included on a Moodle page:
 
 ![Screen grab showing how a shortcode can be used in a Moodle Page](https://ianwild.co.uk/wp-content/uploads/2022/06/using_embed_code.jpg)
+
+Once rendered, the model is displayed:
+
+![Screen grab showing a shortcode being used to display a model of the human skeleton](https://ianwild.co.uk/wp-content/uploads/2022/06/emded_example.jpg)
+
+## Augmented reality (AR)
+
+If _Enable AR view_ is set to _Yes_ then a **View in AR** button is displayed beneath the embedded model. The model can then be viewed in augmented reality on devices that support it. See [https://github.com/iandavidwild/moodle-mod_wavefront/wiki#a-note-on-augmented-reality-support](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#a-note-on-augmented-reality-support)
 
 
