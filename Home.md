@@ -16,3 +16,14 @@ Note: if you want to install the plugin as a ZIP file, Moodle expects a single f
 ## Dependences
 filter_wavefront depends on mod_wavefront version 2022061104 (release 0.0.2.0) or above. Please visit <a href="https://github.com/iandavidwild/moodle-mod_wavefront">https://github.com/iandavidwild/moodle-mod_wavefront</a> for details. You will need to be viewing 3D models on a device capabable of running [WebGL](https://en.wikipedia.org/wiki/WebGL). WebGL is widely supported by modern browsers. However its availability can be dependent on other factors like the GPU supporting it.
 
+# Site administration settings
+The Wavefront filter can be enabled from Administration > Site administration > Plugins > Filters > Manage filters.
+
+The Wavefront filter works without any additional configuration.
+
+# Obtaining a 3D Model shortcode
+An embed shortcode is obtained from a model gallery. You will need to ensure the Wavefront filter is installed and enabled, and that your role has the _mod/wavefront:embed_ capability:
+
+![Screen grab showing a wavefront model shortcode](https://ianwild.co.uk/wp-content/uploads/2022/06/shortcode.jpg)
+
+
