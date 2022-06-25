@@ -46,4 +46,4 @@ Once rendered, the model is displayed:
 
 If, over in the Wavefront gallery, the model has _Enable AR view_ set to _Yes_ then a **View in AR** button is displayed beneath the embedded model. The model can then be viewed in augmented reality on devices that support it. See [https://github.com/iandavidwild/moodle-mod_wavefront/wiki#a-note-on-augmented-reality-support](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#a-note-on-augmented-reality-support)
 
-
+# Troubleshooting
