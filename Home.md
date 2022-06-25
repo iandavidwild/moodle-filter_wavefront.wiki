@@ -21,12 +21,19 @@ The Wavefront filter can be enabled from Administration > Site administration > 
 
 The Wavefront filter works without any additional configuration.
 
-# Obtaining a 3D Model shortcode
-An embed shortcode is obtained from a model gallery. You will need to ensure the Wavefront filter is installed and enabled, editing is turned on, and that your role has the _mod/wavefront:embed_ capability:
+# Embed shortcodes
+These codes can be used to insert 3D models elsewhere in Moodle. 
+
+## Obtaining a code
+Before you begin, ensure the Wavefront filter is installed and enabled. You will need to install the Wavefront renderer activity plugin, create a gallery, and upload one or more models to that gallery. For full instructions see [https://github.com/iandavidwild/moodle-mod_wavefront/wiki#wavefront-activity-settings](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#wavefront-activity-settings). 
+
+editing is turned on, and that your role has the _mod/wavefront:embed_ capability:
 
 ![Screen grab showing a wavefront model shortcode](https://ianwild.co.uk/wp-content/uploads/2022/06/shortcode.jpg)
 
-These codes can be used to insert 3D models elsewhere in Moodle. For example, here is a page containing an intruction to the human skeleton:
+
+
+For example, here is a page containing an intruction to the human skeleton:
 
 ![Screen grab showing how a shortcode can be used in a Moodle Page](https://ianwild.co.uk/wp-content/uploads/2022/06/using_embed_code.jpg)
 
