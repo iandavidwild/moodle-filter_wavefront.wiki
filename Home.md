@@ -43,7 +43,9 @@ Once rendered, the model is displayed:
 ![Screen grab showing a shortcode being used to display a model of the human skeleton](https://ianwild.co.uk/wp-content/uploads/2022/06/emded_example.jpg)
 
 ## Augmented reality (AR)
-
 If, over in the Wavefront gallery, the model has _Enable AR view_ set to _Yes_ then a **View in AR** button is displayed beneath the embedded model. The model can then be viewed in augmented reality on devices that support it. See [https://github.com/iandavidwild/moodle-mod_wavefront/wiki#a-note-on-augmented-reality-support](https://github.com/iandavidwild/moodle-mod_wavefront/wiki#a-note-on-augmented-reality-support)
 
 # Troubleshooting
+If an embed code is not working then:
+* has the model been deleted? Check that the model is still available.
+* has the Atto editor formatted the code with additional, hidden HTML? Try deleting the embed code and re-inserting it. If you are familiar with HTML then try switching to HTML/Code view and ensure the embed code is unaltered. See [https://docs.moodle.org/400/en/Atto_editor#Atto_editor_toolbar](https://docs.moodle.org/400/en/Atto_editor#Atto_editor_toolbar)
