@@ -48,4 +48,4 @@ If, over in the Wavefront gallery, the model has _Enable AR view_ set to _Yes_ t
 # Troubleshooting
 If an embed code is not working then:
 * has the model been deleted? Check that the model is still available.
-* has the Atto editor formatted the code with additional, hidden HTML? Try deleting the embed code and re-inserting it. If you are familiar with HTML then try switching to HTML/Code view and ensure the embed code is unaltered. See [https://docs.moodle.org/400/en/Atto_editor#Atto_editor_toolbar](https://docs.moodle.org/400/en/Atto_editor#Atto_editor_toolbar)
+* has the Atto editor formatted the code with additional, hidden HTML? Try deleting the embed code and re-inserting it. If you are familiar with HTML then try switching to _HTML/Code view_ and ensure the embed code is unaltered. See [https://docs.moodle.org/400/en/Atto_editor#Atto_editor_toolbar](https://docs.moodle.org/400/en/Atto_editor#Atto_editor_toolbar)
